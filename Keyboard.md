@@ -10,7 +10,7 @@
 
 ---
 
-## **`Keyboard().press_key()`**
+### **`Keyboard().press_key()`**
 
 Presses and releases a single key.
 
@@ -34,7 +34,7 @@ Keyboard().press_key(key = "a")
 
 ---
 
-## **`Keyboard().hold_key()`**
+### **`Keyboard().hold_key()`**
 
 Holds a key down.
 
@@ -61,7 +61,7 @@ Keyboard().hold_key(key = "shift")
 
 ---
 
-## **`Keyboard().release_key()`**
+### **`Keyboard().release_key()`**
 
 Releases a previously held key.
 
@@ -85,7 +85,7 @@ Keyboard().release_key(key = "shift")
 
 ---
 
-## **`Keyboard().hotkey()`**
+### **`Keyboard().hotkey()`**
 
 Holds down a combination of keys and releases them in reverse order.
 
@@ -109,7 +109,7 @@ Keyboard().hotkey("ctrl", "shift", "esc")
 
 ---
 
-## **`Keyboard().block_key()`**
+### **`Keyboard().block_key()`**
 
 Blocks all physical input from a specific key.
 
@@ -136,7 +136,7 @@ Keyboard().block_key(key = "esc")
 
 ---
 
-## **`Keyboard().unblock_key()`**
+### **`Keyboard().unblock_key()`**
 
 Unblocks a previously blocked key.
 
@@ -160,7 +160,7 @@ Keyboard().unblock_key(key = "esc")
 
 ---
 
-## **`Keyboard().write()`**
+### **`Keyboard().write()`**
 
 Types a string character by character with advanced, human-like typing error simulations and delays, based on the configured physics.
 
@@ -184,7 +184,7 @@ Keyboard().write(text = "Hello, world!")
 
 ---
 
-## **`KeyboardInfo().is_pressed()`**
+### **`KeyboardInfo().is_pressed()`**
 
 Returns True if the specified key is currently physically held down.
 

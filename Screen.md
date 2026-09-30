@@ -10,7 +10,7 @@
 
 ---
 
-## **`Screen().locate_image()`**
+### **`Screen().locate_image()`**
 
 Searches for a template image on the screen and returns its central coordinates.
 
@@ -42,7 +42,7 @@ x, y = Screen().locate_image(
 
 ---
 
-## **`Screen().locate_text()`**
+### **`Screen().locate_text()`**
 
 Uses OCR to find specific text on the screen and returns its central coordinates.
 
@@ -74,7 +74,7 @@ x, y = Screen().locate_text(
 
 ---
 
-## **`Screen().read_text()`**
+### **`Screen().read_text()`**
 
 Uses OCR to extract all readable text from the screen or a specific region.
 
@@ -99,7 +99,7 @@ text = Screen().read_text(region = (250, 250, 500, 500), monitor_index = 0)
 
 ---
 
-## **`ScreenInfo().resolution`**
+### **`ScreenInfo().resolution`**
 
 Gets the resolution of the primary screen.
 
@@ -119,7 +119,7 @@ width, height = ScreenInfo().resolution
 
 ---
 
-## **`ScreenInfo().width`**
+### **`ScreenInfo().width`**
 
 Gets the width of the primary screen.
 
@@ -139,7 +139,7 @@ width = ScreenInfo().width
 
 ---
 
-## **`ScreenInfo().height`**
+### **`ScreenInfo().height`**
 
 Gets the height of the primary screen.
 
@@ -159,7 +159,7 @@ height = ScreenInfo().height
 
 ---
 
-## **`ScreenInfo().pixel_color()`**
+### **`ScreenInfo().pixel_color()`**
 
 Gets the RGB or hexadecimal color of a specific pixel coordinate.
 
@@ -185,7 +185,7 @@ pixel_color = ScreenInfo().pixel_color(x = 250, y = 500, format = "hexadecimal")
 
 ---
 
-## **`ScreenInfo().work_area`**
+### **`ScreenInfo().work_area`**
 
 Gets the primary screen's work area, excluding the taskbar.
 

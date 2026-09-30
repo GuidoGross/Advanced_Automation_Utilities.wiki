@@ -10,7 +10,7 @@
 
 ---
 
-## **`Sound().play_beep_sound()`**
+### **`Sound().play_beep_sound()`**
 
 Plays a motherboard beep with a specific frequency and duration.
 
@@ -35,7 +35,7 @@ Sound().play_beep_sound(frequency = 1000, duration = 0.5)
 
 ---
 
-## **`Sound().play_audio()`**
+### **`Sound().play_audio()`**
 
 Plays an audio file from the file system.
 
@@ -59,7 +59,7 @@ Sound().play_audio(file_path = "alert.wav")
 
 ---
 
-## **`Sound().play_system_sound()`**
+### **`Sound().play_system_sound()`**
 
 Plays a default Windows system sound.
 
@@ -83,7 +83,7 @@ Sound().play_system_sound(sound_type = "warning")
 
 ---
 
-## **`Sound().speak()`**
+### **`Sound().speak()`**
 
 Synthesizes text to speech using the default Windows voice.
 

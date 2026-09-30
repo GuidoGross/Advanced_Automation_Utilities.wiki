@@ -10,7 +10,7 @@
 
 ---
 
-## **`System().set_clipboard_text()`**
+### **`System().set_clipboard_text()`**
 
 Sets the text content of the Windows clipboard.
 
@@ -34,7 +34,7 @@ System().set_clipboard_text(text = "Text to paste later.")
 
 ---
 
-## **`System().open_process()`**
+### **`System().open_process()`**
 
 Opens a process or file.
 
@@ -58,7 +58,7 @@ System().open_process(process_path = "notepad.exe")
 
 ---
 
-## **`System().kill_process()`**
+### **`System().kill_process()`**
 
 Terminates an active process by its name.
 
@@ -83,7 +83,7 @@ System().kill_process(process = "notepad.exe", force = True)
 
 ---
 
-## **`System().focus_window()`**
+### **`System().focus_window()`**
 
 Brings a specific window to the foreground by its title.
 
@@ -107,7 +107,7 @@ System().focus_window(window_title = "Untitled - Notepad")
 
 ---
 
-## **`System().resize_window()`**
+### **`System().resize_window()`**
 
 Resizes a specific window to the specified dimensions by its title.
 
@@ -133,7 +133,7 @@ System().resize_window(window_title = "Untitled - Notepad", width = 800, height 
 
 ---
 
-## **`System().move_window()`**
+### **`System().move_window()`**
 
 Moves a specific window to the specified coordinates by its title.
 
@@ -159,7 +159,7 @@ System().move_window(window_title = "Untitled - Notepad", x = 250, y = 500)
 
 ---
 
-## **`System().close_window()`**
+### **`System().close_window()`**
 
 Gently closes a specific window by its title.
 
@@ -183,7 +183,7 @@ System().close_window(window_title = "Untitled - Notepad")
 
 ---
 
-## **`System().lock_screen()`**
+### **`System().lock_screen()`**
 
 Locks the Windows session (Win+L).
 
@@ -203,7 +203,7 @@ System().lock_screen()
 
 ---
 
-## **`System().sign_out()`**
+### **`System().sign_out()`**
 
 Signs out the current Windows user.
 
@@ -223,7 +223,7 @@ System().sign_out()
 
 ---
 
-## **`System().sleep()`**
+### **`System().sleep()`**
 
 Puts the computer into sleep mode.
 
@@ -243,7 +243,7 @@ System().sleep()
 
 ---
 
-## **`System().hibernate()`**
+### **`System().hibernate()`**
 
 Puts the computer into hibernation mode.
 
@@ -263,7 +263,7 @@ System().hibernate()
 
 ---
 
-## **`System().shutdown()`**
+### **`System().shutdown()`**
 
 Turns off the computer.
 
@@ -287,7 +287,7 @@ System().shutdown(delay = 60)
 
 ---
 
-## **`System().restart()`**
+### **`System().restart()`**
 
 Restarts the computer.
 
@@ -311,7 +311,7 @@ System().restart(delay = 60)
 
 ---
 
-## **`System().enable_kill_switch()`**
+### **`System().enable_kill_switch()`**
 
 Enables a global kill switch to abort execution instantly.
 
@@ -338,7 +338,7 @@ System().enable_kill_switch("ctrl", "shift", "alt", "k")
 
 ---
 
-## **`System().disable_kill_switch()`**
+### **`System().disable_kill_switch()`**
 
 Disables the global kill switch.
 
@@ -358,7 +358,7 @@ System().disable_kill_switch()
 
 ---
 
-## **`SystemInfo().clipboard_text`**
+### **`SystemInfo().clipboard_text`**
 
 Gets the current text content of the Windows clipboard.
 
@@ -378,7 +378,7 @@ text = SystemInfo().clipboard_text
 
 ---
 
-## **`SystemInfo().active_window_title`**
+### **`SystemInfo().active_window_title`**
 
 Gets the title of the currently focused/active window.
 
@@ -398,7 +398,7 @@ title = SystemInfo().active_window_title
 
 ---
 
-## **`SystemInfo().is_process_running()`**
+### **`SystemInfo().is_process_running()`**
 
 Checks if a specific process is currently running.
 

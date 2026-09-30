@@ -10,7 +10,7 @@
 
 ---
 
-## **`Mouse().move()`**
+### **`Mouse().move()`**
 
 Moves the pointer to the specified coordinates smoothly based on the configured physics.
 
@@ -38,7 +38,7 @@ Mouse().move(x = 250, y = 500)
 
 ---
 
-## **`Mouse().click()`**
+### **`Mouse().click()`**
 
 Clicks the mouse at specified coordinates.
 
@@ -68,7 +68,7 @@ Mouse().click(x = 250, y = 500, button = "left", clicks = 1)
 
 ---
 
-## **`Mouse().double_click()`**
+### **`Mouse().double_click()`**
 
 Performs a double click at specified coordinates.
 
@@ -94,7 +94,7 @@ Mouse().double_click(x = 250, y = 500, button = "left")
 
 ---
 
-## **`Mouse().right_click()`**
+### **`Mouse().right_click()`**
 
 Performs a right click at specified coordinates.
 
@@ -120,7 +120,7 @@ Mouse().right_click(x = 250, y = 500, clicks = 1)
 
 ---
 
-## **`Mouse().middle_click()`**
+### **`Mouse().middle_click()`**
 
 Performs a middle click at specified coordinates.
 
@@ -146,7 +146,7 @@ Mouse().middle_click(x = 250, y = 500, clicks = 1)
 
 ---
 
-## **`Mouse().hold_click()`**
+### **`Mouse().hold_click()`**
 
 Holds down a mouse button at specified coordinates.
 
@@ -175,7 +175,7 @@ Mouse().hold_click(x = 250, y = 500, button = "left")
 
 ---
 
-## **`Mouse().release_click()`**
+### **`Mouse().release_click()`**
 
 Releases a previously held mouse button at specified coordinates.
 
@@ -201,7 +201,7 @@ Mouse().release_click(x = 250, y = 500, button = "left")
 
 ---
 
-## **`Mouse().drag_and_drop()`**
+### **`Mouse().drag_and_drop()`**
 
 Drags an item from start to end coordinates smoothly, based on the configured physics.
 
@@ -232,7 +232,7 @@ Mouse().drag_and_drop(start_x = 250, start_y = 500, end_x = 750, end_y = 250, bu
 
 ---
 
-## **`Mouse().scroll()`**
+### **`Mouse().scroll()`**
 
 Scrolls the mouse wheel by the specified amount in the specified direction.
 
@@ -257,7 +257,7 @@ Mouse().scroll(amount = 1000, direction = "down")
 
 ---
 
-## **`Mouse().scroll_until()`**
+### **`Mouse().scroll_until()`**
 
 Scrolls the mouse wheel continuously until a condition is met.
 
@@ -291,7 +291,7 @@ Mouse().scroll_until(
 
 ---
 
-## **`Mouse().wander()`**
+### **`Mouse().wander()`**
 
 Simulates idle mouse wandering by moving the pointer around randomly.
 
@@ -320,7 +320,7 @@ Mouse().wander(duration = 10, region = (250, 250, 500, 500), maximum_steps = 3)
 
 ---
 
-## **`Mouse().wander_until()`**
+### **`Mouse().wander_until()`**
 
 Simulates idle mouse wandering continuously until a condition is met.
 
@@ -354,7 +354,7 @@ Mouse().wander_until(
 
 ---
 
-## **`MouseInfo().coordinates`**
+### **`MouseInfo().coordinates`**
 
 Gets the current (X, Y) coordinates of the pointer.
 
@@ -374,7 +374,7 @@ x, y = MouseInfo().coordinates
 
 ---
 
-## **`MouseInfo().x`**
+### **`MouseInfo().x`**
 
 Gets the current X coordinate of the pointer.
 
@@ -394,7 +394,7 @@ x = MouseInfo().x
 
 ---
 
-## **`MouseInfo().y`**
+### **`MouseInfo().y`**
 
 Gets the current Y coordinate of the pointer.
 
@@ -414,7 +414,7 @@ y = MouseInfo().y
 
 ---
 
-## **`MouseInfo().pixel_color()`**
+### **`MouseInfo().pixel_color()`**
 
 Gets the RGB or hexadecimal color of the pixel currently under the pointer.
 
@@ -438,7 +438,7 @@ pixel_color = MouseInfo().pixel_color(format = "rgb")
 
 ---
 
-## **`MouseInfo().on_screen`**
+### **`MouseInfo().on_screen`**
 
 Checks if the pointer is currently within the bounds of any screen.
 

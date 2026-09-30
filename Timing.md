@@ -10,7 +10,7 @@
 
 ---
 
-## **`Timing().wait()`**
+### **`Timing().wait()`**
 
 Pauses execution for an exact amount of seconds.
 
@@ -37,7 +37,7 @@ Timing().wait(duration = 2.5)
 
 ---
 
-## **`Timing().wait_random()`**
+### **`Timing().wait_random()`**
 
 Pauses execution for a random duration between two limits.
 
@@ -62,7 +62,7 @@ Timing().wait_random(minimum_duration = 1, maximum_duration = 3)
 
 ---
 
-## **`Timing().wait_until()`**
+### **`Timing().wait_until()`**
 
 Pauses execution until a given condition function is met.
 
@@ -92,7 +92,7 @@ Timing().wait_until(
 
 ---
 
-## **`TimingInfo().time`**
+### **`TimingInfo().time`**
 
 Gets the current time in seconds.
 
@@ -112,7 +112,7 @@ current_time = TimingInfo().time
 
 ---
 
-## **`@measure_time`**
+### **`@measure_time`**
 
 A decorator to automatically measure and print the execution time of any function.
 
