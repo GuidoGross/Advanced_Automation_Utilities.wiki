@@ -10,7 +10,9 @@
 
 ---
 
-## **`WindowNotFoundError`:** Raised when a window cannot be found.
+## **`WindowNotFoundError`**
+
+Raised when a window cannot be found.
 
 **Description:**
 
@@ -22,7 +24,9 @@ Raised when an operation attempts to interact with a window that cannot be found
 
 ---
 
-## **`KillSwitchTriggered`:** Raised when the global kill switch is triggered.
+## **`KillSwitchTriggered`**
+
+Raised when the global kill switch is triggered.
 
 **Description:**
 
