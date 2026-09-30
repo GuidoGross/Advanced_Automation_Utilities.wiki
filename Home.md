@@ -86,7 +86,7 @@ Windows 10 or higher.
 
 ## **Features**
 
-**Choose a module to explore:**
+**Choose a section to explore:**
 
 - **[Mouse](Mouse)**: Clicks, movement, scrolling and physics.
 - **[Keyboard](Keyboard)**: Typing, hotkeys, blocking, and modifiers.
