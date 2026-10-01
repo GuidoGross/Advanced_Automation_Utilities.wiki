@@ -10,6 +10,36 @@
 
 ---
 
+### **`Screen().take_screenshot()`**
+
+Takes a screenshot of the screen or a specific region.
+
+**Description:**
+
+Takes a blazing-fast screenshot using `mss`. Optionally saves it to a file.
+
+**Arguments:**
+
+- **`region` (`Optional[tuple[int, int, int, int]]`):** Format: (left, top, right, bottom).
+- **`monitor_index` (`int`)**
+- **`save_path` (`Optional[str]`):** Must be a valid file path.
+
+**Returns:**
+
+**`mss.base.ScreenShot`**
+
+**Example:**
+
+```python
+screenshot = Screen().take_screenshot(
+    region = (250, 250, 500, 500),
+    monitor_index = 0,
+    save_path = "screenshot.png"
+)
+```
+
+---
+
 ### **`Screen().locate_image()`**
 
 Searches for a template image on the screen and returns its central coordinates.
@@ -22,12 +52,13 @@ Takes a fast screenshot and uses OpenCV Template Matching (`TM_CCOEFF_NORMED`) t
 
 - **`image_path` (`str`):** Must be a valid file path.
 - **`confidence` (`float`):** Must be ≥ 0 and ≤ 1.
+- **`limit` (`int`):** Must be ≥ 0.
 - **`region` (`Optional[tuple[int, int, int, int]]`):** Format: (left, top, right, bottom).
 - **`monitor_index` (`int`)**
 
 **Returns:**
 
-**`tuple[Optional[int], Optional[int]]`:** Format: (x, y).
+**`Union[tuple[Optional[int], Optional[int]], list[tuple[int, int]]]`:** Format: (x, y) or a list of them.
 
 **Example:**
 
@@ -35,6 +66,7 @@ Takes a fast screenshot and uses OpenCV Template Matching (`TM_CCOEFF_NORMED`) t
 x, y = Screen().locate_image(
     image_path = "button.png",
     confidence = 0.9,
+    limit = 1,
     region = (250, 250, 500, 500),
     monitor_index = 0
 )
@@ -181,6 +213,60 @@ Returns the color of the pixel at the specified coordinates on RGB or hexadecima
 
 ```python
 pixel_color = ScreenInfo().pixel_color(x = 250, y = 500, format = "hexadecimal")
+```
+
+---
+
+### **`ScreenInfo().pixel_matches_color()`**
+
+Checks if a pixel matches a specific color with a given tolerance.
+
+**Description:**
+
+Compares the color of the pixel at the specified coordinates with the expected color. If a tolerance is provided, the function will return True if all RGB channels are within the tolerance range.
+
+**Arguments:**
+
+- **`x` (`int`)**
+- **`y` (`int`)**
+- **`expected_color` (`Union[tuple[int, int, int], str]`):** Format: (R, G, B) or "#RRGGBB".
+- **`tolerance` (`float`):** Must be ≥ 0 and ≤ 1.
+
+**Returns:**
+
+**`bool`**
+
+**Example:**
+
+```python
+matches = ScreenInfo().pixel_matches_color(x = 250, y = 500, expected_color = "#FFFFFF", tolerance = 1)
+```
+
+---
+
+### **`ScreenInfo().on_screen()`**
+
+Checks if the given coordinates are within the bounds of a screen or region.
+
+**Description:**
+
+Verifies if the specified (x, y) coordinates fall inside the designated screen or region.
+
+**Arguments:**
+
+- **`x` (`int`)**
+- **`y` (`int`)**
+- **`region` (`Optional[tuple[int, int, int, int]]`):** Format: (left, top, right, bottom).
+- **`monitor_index` (`int`)**
+
+**Returns:**
+
+**`bool`**
+
+**Example:**
+
+```python
+is_visible = ScreenInfo().on_screen(x = 250, y = 500, monitor_index = 0)
 ```
 
 ---

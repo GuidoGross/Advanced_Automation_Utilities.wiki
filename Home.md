@@ -92,8 +92,8 @@ Windows 10 or higher.
 - **[Keyboard](Keyboard)**: Typing, hotkeys, blocking, and modifiers.
 - **[Screen](Screen)**: OCR text reading, image location, and pixel colors.
 - **[Timing](Timing)**: Smart waits, random delays, and performance measuring.
-- **[System](System)**: Process management, window manipulation, and kill-switch.
 - **[Sound](Sound)**: System sounds, TTS (Text-to-Speech), and audio files.
+- **[System](System)**: Process management, window manipulation, and kill-switch.
 - **[Asynchrony](Asynchrony)**: Non-blocking parallel executions.
 - **[Physics](Physics)**: Human-like mouse and keyboard behaviors.
 - **[Exceptions](Exceptions)**: Library-specific errors.

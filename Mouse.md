@@ -438,13 +438,18 @@ pixel_color = MouseInfo().pixel_color(format = "rgb")
 
 ---
 
-### **`MouseInfo().on_screen`**
+### **`MouseInfo().pixel_matches_color()`**
 
-Checks if the pointer is currently within the bounds of any screen.
+Checks if the pixel currently under the pointer matches a specific color.
 
 **Description:**
 
-Verifies if the current mouse coordinates fall inside the desktop's virtual screen boundaries. Useful for multi-monitor setups.
+Takes a micro-screenshot of the exact pixel the mouse is hovering over and compares it with the expected color. If a tolerance is provided, the function will return True if all RGB channels are within the tolerance range.
+
+**Arguments:**
+
+- **`expected_color` (`Union[tuple[int, int, int], str]`):** Format: (R, G, B) or "#RRGGBB".
+- **`tolerance` (`float`):** Must be ≥ 0 and ≤ 1.
 
 **Returns:**
 
@@ -453,5 +458,30 @@ Verifies if the current mouse coordinates fall inside the desktop's virtual scre
 **Example:**
 
 ```python
-is_pointer_on_screen = MouseInfo().on_screen
+matches = MouseInfo().pixel_matches_color(expected_color = "#FFFFFF", tolerance = 1)
+```
+
+---
+
+### **`MouseInfo().on_screen()`**
+
+Checks if the pointer is currently within the bounds of a screen or region.
+
+**Description:**
+
+Verifies if the current mouse coordinates fall inside the designated screen or region. Useful for multi-monitor setups.
+
+**Arguments:**
+
+- **`region` (`Optional[tuple[int, int, int, int]]`):** Format: (left, top, right, bottom).
+- **`monitor_index` (`int`)**
+
+**Returns:**
+
+**`bool`**
+
+**Example:**
+
+```python
+is_pointer_on_screen = MouseInfo().on_screen(region = [250, 250, 500, 500], monitor_index = 0)
 ```
