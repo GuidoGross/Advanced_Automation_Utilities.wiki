@@ -8,8 +8,6 @@
 
 </div>
 
----
-
 ## **Introduction**
 
 Most core controllers (`Mouse`, `Keyboard`, `Screen`, `Sound`, `System`) inherit from a queueable controller base. This means any action they provide can be executed either synchronously (blocking the main thread) or asynchronously (queued in a background worker thread).
@@ -28,9 +26,7 @@ with mouse.asynchronous() as mouse_task:
     mouse.scroll(amount = 1000, direction = "down")
 ```
 
----
-
-## **Embede timing actions**
+## **Embeded timing actions**
 
 Because every controller is queueable, they all inherit basic timing capabilities. These allow you to inject precise pauses directly into your asynchronous chains.
 
@@ -106,8 +102,6 @@ with mouse.asynchronous() as mouse_task:
     )
 ```
 
----
-
 ## **Task Management**
 
 When you use the `asynchronous()` context manager, it returns a `Task` object. This object allows you to monitor and control the background thread.
@@ -154,7 +148,6 @@ if image_found: mouse_task.cancel()
 
 ### **`Task.is_done`**
 
-"""
 **Description:**
 
 Checks if the task is complete or cancelled.
@@ -170,9 +163,6 @@ with keyboard.asynchronous() as keyboard_task: keyboard.write("Hello, world!")
 with mouse.asynchronous() as mouse_task:
     mouse.wander_until(condition_function = lambda: keyboard_task.is_done)
 ```
-"""
-
----
 
 ## **Returning Results**
 

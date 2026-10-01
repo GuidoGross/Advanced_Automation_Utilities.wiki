@@ -12,8 +12,6 @@
 
 </div>
 
----
-
 ## **Purpose**
 
 **This library is designed for scripts and applications that need:**
@@ -23,8 +21,6 @@
 - Fast and accurate screen vision (OCR and image matching).
 - Asynchronous execution and method chaining.
 - Reliable timing, sound, and system-level operations.
-
----
 
 ## **Requirements**
 
@@ -54,8 +50,6 @@ Python (v3.10 or higher)
 
 Windows 10 or higher.
 
----
-
 ## **Installation**
 
 - **Install:**
@@ -81,8 +75,6 @@ Windows 10 or higher.
   ```bash
   pip uninstall -y advanced_automation_utilities
   ```
-
----
 
 ## **Features**
 
