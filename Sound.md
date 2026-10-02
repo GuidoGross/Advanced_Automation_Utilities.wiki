@@ -35,30 +35,6 @@ Sound().play_beep_sound(frequency = 1000, duration = 0.5)
 
 ---
 
-### **`Sound().play_audio()`**
-
-Plays an audio file from the file system.
-
-**Description:**
-
-Uses the native Windows MCI API for lightweight audio playback.
-
-**Arguments:**
-
-- **`file_path` (`str`)**
-
-**Returns:**
-
-**`Self`**
-
-**Example:**
-
-```python
-Sound().play_audio(file_path = "alert.wav")
-```
-
----
-
 ### **`Sound().play_system_sound()`**
 
 Plays a default Windows system sound.
@@ -79,6 +55,30 @@ Plays a default Windows system sound between the given options.
 
 ```python
 Sound().play_system_sound(sound_type = "warning")
+```
+
+---
+
+### **`Sound().play_audio()`**
+
+Plays an audio file from the file system.
+
+**Description:**
+
+Uses the native Windows MCI API for lightweight audio playback.
+
+**Arguments:**
+
+- **`file_path` (`str`)**
+
+**Returns:**
+
+**`Self`**
+
+**Example:**
+
+```python
+Sound().play_audio(file_path = "alert.wav")
 ```
 
 ---
